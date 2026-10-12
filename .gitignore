@@ -1,0 +1,62 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+site_config.json
+common_site_config.json
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Runtime data, logs, and database backups
+sites/
+logs/
+*.log
+*.sql
+*.sql.gz
+*.dump
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+backups/
+db_backups/
+database_backups/
+
+# Python and test artifacts
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage/
+coverage.xml
+htmlcov/
+.venv/
+venv/
+env/
+dist/
+build/
+
+# JavaScript and editor artifacts
+node_modules/
+.DS_Store
+.idea/
+.vscode/
+.fleet/
+.history/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# Local working patches and source snapshots
+*.patch
+*.diff
+source-snapshots/
+local-snapshots/
+snapshots/

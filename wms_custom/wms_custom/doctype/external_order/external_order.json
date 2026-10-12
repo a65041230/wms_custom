@@ -1,0 +1,111 @@
+{
+  "actions": [],
+  "allow_rename": 1,
+  "autoname": "",
+  "creation": "2026-08-16 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": [
+    "platform",
+    "external_order_id",
+    "external_status",
+    "order_date",
+    "delivery_date",
+  "integration_status",
+  "current_step",
+  "failure_reason",
+  "internal_sales_order",
+  "items"
+  ],
+  "fields": [
+    {
+      "fieldname": "platform",
+      "fieldtype": "Select",
+      "label": "Platform",
+      "options": "\nShopee\nMOMO\nPChome",
+      "reqd": 1,
+      "set_only_once": 1
+    },
+    {
+      "fieldname": "external_order_id",
+      "fieldtype": "Data",
+      "label": "External Order ID",
+      "reqd": 1,
+      "set_only_once": 1
+    },
+    {
+      "fieldname": "external_status",
+      "fieldtype": "Data",
+      "label": "External Status"
+    },
+    {
+      "fieldname": "order_date",
+      "fieldtype": "Datetime",
+      "label": "Order Date"
+    },
+    {
+      "fieldname": "delivery_date",
+      "fieldtype": "Date",
+      "label": "Delivery Date"
+    },
+    {
+      "fieldname": "integration_status",
+      "fieldtype": "Select",
+      "label": "Integration Status",
+      "options": "RECEIVED\nPROCESSING\nCOMPLETED\nFAILED"
+    },
+    {
+   "fieldname": "current_step",
+   "fieldtype": "Select",
+   "label": "Current Step",
+   "options": "RECEIVED\nMAPPING\nMAPPED\nSALES_ORDER_CREATED\nSALES_ORDER_SUBMITTED"
+  },
+  {
+   "fieldname": "failure_reason",
+   "fieldtype": "Text",
+   "label": "Failure Reason",
+   "read_only": 1
+  },
+  {
+      "fieldname": "internal_sales_order",
+      "fieldtype": "Link",
+      "label": "Internal Sales Order",
+      "options": "Sales Order"
+    },
+    {
+      "fieldname": "items",
+      "fieldtype": "Table",
+      "label": "Items",
+      "options": "External Order Line"
+    }
+  ],
+  "grid_page_length": 20,
+  "index_web_pages_for_search": 1,
+  "is_virtual": 0,
+  "links": [],
+  "modified": "2026-08-16 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "Wms Custom",
+  "name": "External Order",
+  "naming_rule": "",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "amend": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "report": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 1
+}
