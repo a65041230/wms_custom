@@ -56,5 +56,5 @@ Do not modify Core; write `tabBin` or `development.localhost` business data; rer
 - Repo remote: `https://github.com/a65041230/wms_custom.git` (private).
 - `main` / `origin/main`: `9c4bb7ab0e2133cc94ea0351163f945d4ae8e9fd` at inventory.
 - CI local branch: `ci/initial-github-actions` at `d8410eae8dec8028d38c5d5ef4b447ef210d8d4a`; remote CI branch **absent**, PR **none**, GitHub Actions **NOT RUN** at inventory. Local Ruff/offline test results are separate.
-- Docs branch: `docs/agent-context-standardization`, based on `origin/main`; PR/CI not yet run when this status was written.
+- Docs branch: `docs/agent-context-standardization`, based on `origin/main`; [Draft PR #1](https://github.com/a65041230/wms_custom/pull/1) is open. Its check rollup was empty at the 2026-10-13 review (**NOT RUN**, not PASS).
 - Historical evidence and SHA-256: [README handoff archive](handoffs/2026-10-13-readme-m46-archive.md). Verify source/tests/Git/runtime again before acting on historical statements.
